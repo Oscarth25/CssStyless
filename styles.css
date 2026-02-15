@@ -1,0 +1,67 @@
+
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: navy;
+}
+
+section p {
+  line-height: 1.6;
+}
+
+.descripcion {
+  font-style: italic;
+  color: darkgreen;
+}
+
+.menu {
+  background-color: #f0f0f0;
+  padding: 10px;
+}
+
+.activo {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.destacado {
+  background-color: #ffffcc;
+  border-left: 4px solid orange;
+}
+
+.caja {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+#encabezado {
+  background-color: #e0e0ff;
+  padding: 20px;
+}
+
+h2, h3 {
+  color: teal;
+}
+
+div.caja > p {
+  color: brown;
+}
+
+h3 + p {
+  font-weight: bold;
+  color: crimson;
+}
+
+h3 ~ p {
+  font-style: italic;
+}
+
+p[atributo-ejemplo] {
+  background-color: #eaffea;
+  border: 1px dashed green;
+}
